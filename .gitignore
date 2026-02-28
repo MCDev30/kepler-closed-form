@@ -1,0 +1,40 @@
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Jupyter Notebooks
+test1.ipynb
+test3.ipynb
+
+# Compiled Python files
+*.pyc
+__pycache__/
+
+# Environment folders
+.env/
+.venv/
+venv/
+ENV/
+env/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Results
+*.out
+*.bak
+
+# VS Code files
+.vscode/
+
+# macOS files
+*.DS_Store
+
+# Pytest cache
+.pytest_cache/
+
+# Temporary files
+*~
